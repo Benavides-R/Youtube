@@ -503,5 +503,15 @@
     "fecha": "2026-11-29",
     "idea_id": "sl-18",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-11-29",
+    "titulo": "Filtro de decisiones: ¿Te acerca o te aleja?",
+    "tema_clave": "decir_no",
+    "sub_nicho": "productividad",
+    "formula": null,
+    "idea_id": "sl-32",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
