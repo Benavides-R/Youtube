@@ -518,5 +518,15 @@
     "fecha": "2026-11-30",
     "idea_id": "sl-11",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-11-30",
+    "titulo": "Aversión a la pérdida: ¿Qué ganarías si arriesgas?",
+    "tema_clave": "malas_decisiones",
+    "sub_nicho": "mente",
+    "formula": null,
+    "idea_id": "sl-15",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
