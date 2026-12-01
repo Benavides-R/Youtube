@@ -988,5 +988,15 @@
     "fecha": "2026-12-01",
     "idea_id": "su-20",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Pequeños pasos hoy, grandes logros mañana #Shorts",
+    "tema_clave": "sesgo_presente",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-21",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
