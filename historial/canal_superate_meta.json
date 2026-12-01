@@ -533,5 +533,15 @@
     "fecha": "2026-12-01",
     "idea_id": "sl-41",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Elige dónde registrar tu hábito y controla tu progreso",
+    "tema_clave": "registro_habito",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "sl-42",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
