@@ -661,5 +661,10 @@
     "idea_id": null,
     "pasaje": null,
     "fuente": "androidauthority.com"
+  },
+  {
+    "fecha": "2026-12-01",
+    "idea_id": "ap-06",
+    "estado": "descartada"
   }
 ]
