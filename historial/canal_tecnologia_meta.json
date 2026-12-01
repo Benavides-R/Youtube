@@ -666,5 +666,15 @@
     "fecha": "2026-12-01",
     "idea_id": "ap-06",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Ponle PIN a tu SIM antes de que te roben #Shorts",
+    "tema_clave": "pin_sim",
+    "sub_nicho": "estafas",
+    "formula": "La función que tu Android ya trae y no usas",
+    "idea_id": "es-06",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
