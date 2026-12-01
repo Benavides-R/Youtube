@@ -1142,5 +1142,13 @@
     "sub_nicho": "conceptos",
     "idea_id": "cs-39",
     "pasaje": null
+  },
+  {
+    "fecha": "2026-12-01",
+    "titulo": "Pide ayuda antes de que el problema se haga más grande.",
+    "tema_clave": "pedir_ayuda",
+    "sub_nicho": "frases",
+    "idea_id": "cf-49",
+    "pasaje": null
   }
 ]
