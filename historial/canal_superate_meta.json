@@ -528,5 +528,10 @@
     "idea_id": "sl-15",
     "pasaje": null,
     "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-01",
+    "idea_id": "sl-41",
+    "estado": "descartada"
   }
 ]
