@@ -1033,5 +1033,15 @@
     "fecha": "2026-12-02",
     "idea_id": "su-44",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Reto: 24h sin quejarte, reinicia al primer impulso #Shorts",
+    "tema_clave": "sin_quejarse",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-59",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
