@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "4 palabras que dan fuerza divina: Filipenses 4:13 #Shorts",
-    "tema_clave": "fuerza",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Filipenses 4:13"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "Descarga tu ansiedad en 1 paso: 1 Pedro 5:7 #Shorts",
     "tema_clave": "ansiedad",
     "sub_nicho": null,
@@ -1121,6 +1113,16 @@
     "formula": null,
     "idea_id": "bi-02",
     "pasaje": "Salmo 23:1-4",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "¿Cómo dejar la rivalidad y servir? Filipenses 2:3-4 #Shorts",
+    "tema_clave": "humildad",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-42",
+    "pasaje": "Filipenses 2:3-4",
     "fuente": "conocimiento_estable"
   }
 ]
