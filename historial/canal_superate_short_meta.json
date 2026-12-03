@@ -1048,5 +1048,15 @@
     "fecha": "2026-12-03",
     "idea_id": "su-24",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Despierta sin buscar: todo listo la noche anterior #Shorts",
+    "tema_clave": "entorno",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-25",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
