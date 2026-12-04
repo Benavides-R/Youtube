@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "Descarga tu ansiedad en 1 paso: 1 Pedro 5:7 #Shorts",
-    "tema_clave": "ansiedad",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "1 Pedro 5:7"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "Calma instantánea en caos: Salmo 46:10 #Shorts",
     "tema_clave": "calma",
     "sub_nicho": null,
@@ -1123,6 +1115,16 @@
     "formula": null,
     "idea_id": "bi-42",
     "pasaje": "Filipenses 2:3-4",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "¿Qué hacer cuando temes perder todo? Daniel 3:16-18 #Shorts",
+    "tema_clave": "fe_firme",
+    "sub_nicho": "historias",
+    "formula": null,
+    "idea_id": "bi-69",
+    "pasaje": "Daniel 3:16-18",
     "fuente": "conocimiento_estable"
   }
 ]
