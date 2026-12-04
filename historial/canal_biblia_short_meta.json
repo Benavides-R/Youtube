@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "Calma instantánea en caos: Salmo 46:10 #Shorts",
-    "tema_clave": "calma",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Salmo 46:10"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "El rico necio que perdió todo en 1 noche #Shorts",
     "tema_clave": "dinero",
     "sub_nicho": null,
@@ -1125,6 +1117,16 @@
     "formula": null,
     "idea_id": "bi-69",
     "pasaje": "Daniel 3:16-18",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-04",
+    "titulo": "Lo que dice Salmo 139:14 sobre tu identidad #Shorts",
+    "tema_clave": "valor_propio",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-60",
+    "pasaje": "Salmo 139:14",
     "fuente": "conocimiento_estable"
   }
 ]
