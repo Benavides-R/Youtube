@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "El rico necio que perdió todo en 1 noche #Shorts",
-    "tema_clave": "dinero",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Lucas 12:15-21"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "Jesús prohíbe juzgar en 1 frase: descubre su poder #Shorts",
     "tema_clave": "juzgar",
     "sub_nicho": null,
@@ -1127,6 +1119,16 @@
     "formula": null,
     "idea_id": "bi-60",
     "pasaje": "Salmo 139:14",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "¿Qué significa creer sin evidencia? Hebreos 11:1 #Shorts",
+    "tema_clave": "fe",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-18",
+    "pasaje": "Hebreos 11:1",
     "fuente": "conocimiento_estable"
   }
 ]
