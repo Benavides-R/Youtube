@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-14",
-    "titulo": "Lo único que de verdad controlas #Shorts",
-    "tema_clave": "control",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-14",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-15",
     "titulo": "Pega un hábito nuevo a uno que ya tienes #Shorts",
     "tema_clave": "habito_anclado",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-60",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Actúa ahora, aunque sea imperfecto: gana momentum #Shorts",
+    "tema_clave": "yo_futuro",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-38",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
