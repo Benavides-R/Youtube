@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-14",
-    "titulo": "La trampa de seguir solo porque ya invertiste #Shorts",
-    "tema_clave": "costo_hundido",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-18",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-14",
     "titulo": "Lo único que de verdad controlas #Shorts",
     "tema_clave": "control",
     "sub_nicho": "mentalidad",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-47",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Desafío: agradece un detalle y siente la diferencia #Shorts",
+    "tema_clave": "gracias_alguien",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-60",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
