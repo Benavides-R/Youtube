@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-15",
-    "titulo": "Una sola prioridad para hoy #Shorts",
-    "tema_clave": "una_prioridad",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-29",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-16",
     "titulo": "Si tarda menos de 2 minutos, hazlo ya #Shorts",
     "tema_clave": "dos_minutos",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-26",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-06",
+    "titulo": "Agenda en bloques: termina lo que empiezas #Shorts",
+    "tema_clave": "bloque_tiempo",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-48",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
