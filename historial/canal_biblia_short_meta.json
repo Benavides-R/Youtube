@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "La oveja perdida que cambia todo #Shorts",
-    "tema_clave": "gracia",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Lucas 15:3-7"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "Romanos 12:2: Rompe tu piloto automático en 30 seg #Shorts",
     "tema_clave": "mente_renovada",
     "sub_nicho": null,
@@ -1131,6 +1123,16 @@
     "formula": null,
     "idea_id": "bi-50",
     "pasaje": "Mateo 6:19-21",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-06",
+    "titulo": "¿Te preocupa qué comerás mañana? Mateo 6:25-34 #Shorts",
+    "tema_clave": "afan",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-03",
+    "pasaje": "Mateo 6:25-34",
     "fuente": "conocimiento_estable"
   }
 ]
