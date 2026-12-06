@@ -1,14 +1,6 @@
 [
   {
     "fecha": "2026-10-10",
-    "titulo": "Romanos 12:2: Rompe tu piloto automático en 30 seg #Shorts",
-    "tema_clave": "mente_renovada",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Romanos 12:2"
-  },
-  {
-    "fecha": "2026-10-10",
     "titulo": "Job agradeció en la peor crisis: lección de gratitud #Shorts",
     "tema_clave": "pruebas",
     "sub_nicho": null,
@@ -1133,6 +1125,16 @@
     "formula": null,
     "idea_id": "bi-03",
     "pasaje": "Mateo 6:25-34",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-06",
+    "titulo": "¿Quién necesita tu ayuda ahora? Lucas 10:25-37 #Shorts",
+    "tema_clave": "projimo",
+    "sub_nicho": "amor",
+    "formula": null,
+    "idea_id": "bi-33",
+    "pasaje": "Lucas 10:25-37",
     "fuente": "conocimiento_estable"
   }
 ]
