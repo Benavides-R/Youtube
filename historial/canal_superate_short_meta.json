@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-15",
-    "titulo": "Pega un hábito nuevo a uno que ya tienes #Shorts",
-    "tema_clave": "habito_anclado",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-24",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-15",
     "titulo": "Una sola prioridad para hoy #Shorts",
     "tema_clave": "una_prioridad",
     "sub_nicho": "reto",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-38",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-06",
+    "titulo": "Registra tu hábito y visualiza el progreso cada día #Shorts",
+    "tema_clave": "calendario",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-26",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
