@@ -1,18 +1,5 @@
 [
   {
-    "fecha": "2026-10-10",
-    "titulo": "Job agradeció en la peor crisis: lección de gratitud #Shorts",
-    "tema_clave": "pruebas",
-    "sub_nicho": null,
-    "idea_id": null,
-    "pasaje": "Job 1:20-22"
-  },
-  {
-    "fecha": "2026-10-13",
-    "idea_id": "bi-01",
-    "estado": "descartada"
-  },
-  {
     "fecha": "2026-10-13",
     "titulo": "Salmo 23: confianza cuando la muerte parece cerca #Shorts",
     "tema_clave": "miedo",
@@ -1141,5 +1128,15 @@
     "fecha": "2026-12-07",
     "idea_id": "bi-43",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "Isaías 43:18-19: cómo dejar el pasado y ver lo nuevo #Shorts",
+    "tema_clave": "soltar_pasado",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-61",
+    "pasaje": "Isaías 43:18-19",
+    "fuente": "conocimiento_estable"
   }
 ]
