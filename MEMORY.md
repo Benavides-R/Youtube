@@ -1,6 +1,14 @@
 # MEMORY.md - Historial de Cambios del Pipeline de Ofertas
 
-## Fecha: 6 de Noviembre 2026 (última actualización)
+## Fecha: 7 de Diciembre 2026 (última actualización)
+
+---
+
+## Cambios Recientes (7 Diciembre 2026)
+
+| Commit | Cambio |
+|--------|--------|
+| `a14a48d` | **Canal de tecnología: menos ofertas, más datos útiles**. Se quitó `v2.rendimiento` (el archivo `historial/rendimiento_tecnologia.json` solo tenía 6 videos viejos de ofertas/gadgets de octubre y le decía a la IA que "lo que mejor funciona" eran las ofertas). Se agregó el sub-nicho **`datos`** con 19 ideas verificables (calor al grabar, WiFi lento, ciclos de batería, GPS sin datos, fotos de noche, modo desarrollador, etc.) y el banco pasó de **55 a 117 ideas** (+47: estafas, funciones, privacidad, mitos, apps, ahorro, celular viejo, historia, gadgets y datos). La rotación ahora usa **pesos** por sub-nicho (`peso` en `config/canal_tecnologia.json`; `ordenSubNichos()` ordena por deuda = días sin usarse × peso, con 1 por defecto para no cambiar los otros canales): estafas/funciones 3, privacidad/datos 2.5, mitos/apps 1.5, ahorro/celular viejo 1, historia 0.8, gadgets 0.5, noticias 0.4. Noticias solo dispara plan B cuando de verdad es la primera de la lista (antes bastaba con encontrarla en el recorrido y dejaba sin turno a historia/gadgets). Se activó `reciclar: true` para reutilizar una idea del banco con título nuevo antes de caer a plan B. CTA suavizado: `cierre_audio` configurable en `promocion`, `cierre_facebook` con los trucos primero y las ofertas como algo aparte, y ejemplos de tono del perfil sin el cierre vendedor. Simulación: 30 días → 6 estafas, 5 datos, 5 funciones, 4 privacidad, 3 mitos, 2 ahorro, 2 apps, 2 celular viejo, 1 historia; 90 días con reciclaje → solo 2 corridas de plan B. Verificado con `node --check`, parseo de JSON y simulación de rotación |
 
 ---
 
