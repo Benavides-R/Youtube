@@ -18,14 +18,21 @@ function pasajesEnEnfriamiento(meta, hoy, dias) {
 }
 
 // Más tiempo sin usarse primero; si nunca se usó cuenta como el más antiguo; empate -> orden de la lista.
-function ordenSubNichos(subNichos, meta) {
+// Peso opcional por sub-nicho (cfg.sub_nichos[].peso, por defecto 1): se ordena por
+// "deuda" = días sin usarse × peso, así un peso mayor hace que ese sub-nicho vuelva
+// a tocar antes (sale más seguido). Sin pesos, todos valen 1 y el orden es el de antes.
+function ordenSubNichos(subNichos, meta, hoy = Date.now()) {
   const ultimo = {};
   validas(meta).forEach((m) => {
     if (m.sub_nicho) ultimo[m.sub_nicho] = Math.max(ultimo[m.sub_nicho] || 0, Date.parse(m.fecha));
   });
   return subNichos
-    .map((s, i) => ({ s, i, t: ultimo[s.clave] || 0 }))
-    .sort((a, b) => a.t - b.t || a.i - b.i)
+    .map((s, i) => {
+      const peso = Number(s.peso) > 0 ? Number(s.peso) : 1;
+      const t = ultimo[s.clave] || 0;
+      return { s, i, t, deuda: t ? ((hoy - t) / DIA) * peso : Number.MAX_SAFE_INTEGER };
+    })
+    .sort((a, b) => b.deuda - a.deuda || a.t - b.t || a.i - b.i)
     .map((x) => x.s);
 }
 
@@ -60,8 +67,16 @@ function elegirIdeaDelBanco({ banco, meta, subNichos, hoy = Date.now(), diasTema
   const ultimoUso = (id) =>
     Math.max(0, ...validas(meta).filter((m) => m.idea_id === id).map((m) => Date.parse(m.fecha)));
 
-  for (const sn of ordenSubNichos(subNichos, meta)) {
-    if (sn.usa_noticias) return null; // le toca el turno a noticias (plan B)
+  const orden = ordenSubNichos(subNichos, meta, hoy);
+  for (let idx = 0; idx < orden.length; idx++) {
+    const sn = orden[idx];
+    // Noticias no tiene banco: solo dispara plan B cuando de verdad le toca
+    // (es la primera de la lista). Si está más abajo, se salta para no dejar
+    // sin turno a los sub-nichos de menor peso (historia, gadgets...).
+    if (sn.usa_noticias) {
+      if (idx === 0) return null;
+      continue;
+    }
     const delSub = banco.filter((i) => i.sub_nicho === sn.clave && habilitada(i));
     const nuevas = delSub.filter((i) => !usadasTodas.has(i.id) && tituloLibre(i));
     if (nuevas.length) return { idea: nuevas[0], sub_nicho: sn };

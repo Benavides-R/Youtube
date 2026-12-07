@@ -73,7 +73,7 @@ function armarDescripcionFacebook(parrafo, promo, hashtags, cierreFb, inicial) {
   if (cierreFb) partes.push(cierreFb);
   if (inicial) partes.push(inicial);
   partes.push(quitarSuscripcion(parrafo).trim());
-  if (promo && promo.activa) partes.push("Los enlaces de ofertas están en la biografía de la página.");
+  if (promo && promo.activa) partes.push("Si buscas ofertas, los enlaces están en la biografía de la página.");
   if (hashtags && hashtags.length) partes.push(hashtags.join(" "));
   return partes.join("\n\n");
 }

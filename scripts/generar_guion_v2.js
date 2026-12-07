@@ -100,7 +100,7 @@ function systemPromptGuion(cfg, p, esLargo) {
   const max = Math.round(palabras * 1.1);
   const promo = cfg.promocion;
   const cierre = !esLargo && promo && promo.activa
-    ? `AL FINAL, en TODOS los videos, cierra con UNA sola frase corta invitando a conocer el canal de ofertas, dicha como se lo contarías a un amigo: natural, relajada, nunca como anuncio. VARÍA la frase en cada video; por ejemplo: "si te interesa ahorrar, en mi perfil tengo un canal de ofertas", "en mi perfil de YouTube hay un canal de ofertas con descuentos diarios" o "el enlace lo dejo en los comentarios". NUNCA menciones URLs ni nombres exactos de canales en el audio.`
+    ? (promo.cierre_audio || `AL FINAL, en TODOS los videos, cierra con UNA sola frase corta invitando a conocer el canal de ofertas, dicha como se lo contarías a un amigo: natural, relajada, nunca como anuncio. VARÍA la frase en cada video; por ejemplo: "si te interesa ahorrar, en mi perfil tengo un canal de ofertas", "en mi perfil de YouTube hay un canal de ofertas con descuentos diarios" o "el enlace lo dejo en los comentarios". NUNCA menciones URLs ni nombres exactos de canales en el audio.`)
     : "";
   const estiloImg = cfg.estilo_imagenes || p.imagenes_ejemplos;
   const estructura = esLargo ? `${ESTRUCTURA_LARGO}${p.largo_extra ? " " + p.largo_extra : ""}` : p.guion_estructura;
@@ -324,7 +324,7 @@ async function ejecutar(cfg, nombreConfig) {
       idea = { ...sel.idea, material_citado: null };
       subNicho = sel.sub_nicho;
     } else if (v2.plan_b) {
-      subNicho = forzarEsta ? subNoticias : S.ordenSubNichos(cfg.sub_nichos, meta)[0];
+      subNicho = forzarEsta ? subNoticias : S.ordenSubNichos(cfg.sub_nichos, meta, hoy)[0];
       const formula = S.elegirFormula(cfg.formulas, meta);
       const material = await buscarCandidatos(cfg.feeds);
       console.log(`Plan B: sub-nicho ${subNicho.clave}, ${material.length} noticias disponibles`);

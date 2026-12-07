@@ -9,27 +9,28 @@
     "banco": "config/banco_ideas_tecnologia.json",
     "cooldown_dias": 14,
     "plan_b": true,
-    "reciclar": false,
-    "rendimiento": "historial/rendimiento_tecnologia.json",
+    "reciclar": true,
     "hashtags_default": ["#TrucosAndroid", "#Android"],
     "cierre_facebook": [
-      "Sigue la página: trucos de Android y descuentos para ahorrar en tecnología.",
-      "Sigue la página para trucos de Android y descuentos en tecnología.",
-      "Sigue la página: cada día trucos de Android y ofertas de tecnología."
-    ]
+      "Sigue la página para más trucos de Android. Las ofertas de tecnología van aparte, en el canal de Telegram.",
+      "Más trucos de Android cada día. Si buscas ofertas, están en el canal de Telegram.",
+      "Sigue la página: trucos de Android todos los días. Descuentos, aparte, en Telegram."
+    ],
+    "cierre_audio": "AL FINAL, cierra con UNA sola frase corta que invite a seguir viendo trucos de Android. Si mencionas ofertas, que sea algo secundario y sin sonar a venta, por ejemplo: 'si quieres más trucos como este, sígueme; y si buscas ofertas, están en mi canal de Telegram'. VARÍA la frase en cada video. NUNCA menciones URLs ni nombres exactos de canales en el audio."
   },
   "estilo": "claro, cercano, tono de revelación/curiosidad ('esto no lo sabías'), sin tecnicismos innecesarios, con datos concretos y verificables, acento colombiano neutro, energía entusiasta pero no exagerada. SUENA NATURAL: como un amigo colombiano contándote algo útil de forma espontánea, NUNCA como locutor, anuncio ni persona leyendo un guion. Puedes nombrar la ruta de un ajuste en una sola frase (ej: 'normalmente en Ajustes, Seguridad; el nombre cambia según la marca') pero NUNCA formato de tutorial paso a paso, porque el video no muestra capturas de pantalla reales",
   "sub_nichos": [
-    {"clave": "estafas", "nombre": "Estafas y seguridad en WhatsApp, SMS y apps falsas, para usuarios en Colombia y Latinoamérica", "usa_noticias": false},
-    {"clave": "funciones", "nombre": "Funciones reales de Android que casi nadie usa", "usa_noticias": false},
-    {"clave": "privacidad", "nombre": "Privacidad: qué datos guarda tu celular o Google y cómo controlarlos", "usa_noticias": false},
-    {"clave": "noticias", "nombre": "Noticia reciente de Android o de apps explicada en 30 segundos", "usa_noticias": true},
-    {"clave": "ahorro", "nombre": "Ahorrar plata: datos móviles, suscripciones y cobros que no ves", "usa_noticias": false},
-    {"clave": "mitos_bateria", "nombre": "Mitos y verdades sobre batería y carga", "usa_noticias": false},
-    {"clave": "apps", "nombre": "Apps gratis útiles y poco conocidas", "usa_noticias": false},
-    {"clave": "celular_viejo", "nombre": "Revivir o cuidar un celular viejo o lento", "usa_noticias": false},
-    {"clave": "historia", "nombre": "Historia y fallos documentados de la tecnología móvil", "usa_noticias": false},
-    {"clave": "gadgets", "nombre": "Accesorios y gadgets: qué mirar antes de comprar", "usa_noticias": false}
+    {"clave": "estafas", "nombre": "Estafas y seguridad en WhatsApp, SMS y apps falsas, para usuarios en Colombia y Latinoamérica", "usa_noticias": false, "peso": 3},
+    {"clave": "funciones", "nombre": "Funciones reales de Android que casi nadie usa", "usa_noticias": false, "peso": 3},
+    {"clave": "privacidad", "nombre": "Privacidad: qué datos guarda tu celular o Google y cómo controlarlos", "usa_noticias": false, "peso": 2.5},
+    {"clave": "datos", "nombre": "Datos curiosos y explicaciones de la tecnología que usas todos los días, sin ofertas", "usa_noticias": false, "peso": 2.5},
+    {"clave": "mitos_bateria", "nombre": "Mitos y verdades sobre batería y carga", "usa_noticias": false, "peso": 1.5},
+    {"clave": "apps", "nombre": "Apps gratis útiles y poco conocidas", "usa_noticias": false, "peso": 1.5},
+    {"clave": "ahorro", "nombre": "Ahorrar plata: datos móviles, suscripciones y cobros que no ves", "usa_noticias": false, "peso": 1},
+    {"clave": "celular_viejo", "nombre": "Revivir o cuidar un celular viejo o lento", "usa_noticias": false, "peso": 1},
+    {"clave": "historia", "nombre": "Historia y fallos documentados de la tecnología móvil", "usa_noticias": false, "peso": 0.8},
+    {"clave": "noticias", "nombre": "Noticia reciente de Android o de apps explicada en 30 segundos", "usa_noticias": true, "peso": 0.4},
+    {"clave": "gadgets", "nombre": "Accesorios y gadgets: qué mirar antes de comprar", "usa_noticias": false, "peso": 0.5}
   ],
   "formulas": [
     "Mito vs realidad",
@@ -39,7 +40,8 @@
     "Qué pasó con X (historia documentada)",
     "Noticia explicada en 30 segundos y qué significa para ti",
     "X vs Y en un solo punto concreto",
-    "Pregunta incómoda que tiene respuesta real"
+    "Pregunta incómoda que tiene respuesta real",
+    "Por qué pasa X (explicación real)"
   ],
   "feeds": [
     "https://feeds.weblogssl.com/xatakandroid",
@@ -53,6 +55,6 @@
     "activa": true,
     "link_telegram": "https://t.me/Benatechs_Descuentos",
     "link_sitio": "https://oferta-radar.com",
-    "estilo": "cierre directo y simple, SIN sarcasmo (la IA no lo maneja bien). Ejemplo de tono a seguir: 'Si vas a comprar en Amazon, ahorra plata con nuestros cupones y ofertas diarias en Telegram'. Debe ser claro, útil, sin rodeos ni intentos de gracia, informativo y directo"
+    "estilo": "cierre breve y natural que primero invita a seguir por los trucos; si menciona ofertas, que sea algo secundario y sin sonar a venta. Ejemplo de tono: 'si quieres más trucos como este, sígueme; y si buscas ofertas, están en mi canal de Telegram'. Sin sarcasmo, claro y directo"
   }
 }
