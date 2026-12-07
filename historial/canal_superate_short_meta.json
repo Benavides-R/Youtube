@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-16",
-    "titulo": "Si tarda menos de 2 minutos, hazlo ya #Shorts",
-    "tema_clave": "dos_minutos",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-02",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-16",
     "titulo": "Tu mente solo busca lo que ya crees #Shorts",
     "tema_clave": "confirmacion",
     "sub_nicho": "errores",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-48",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-07",
+    "titulo": "¿Crees saberlo todo? El efecto Dunning‑Kruger #Shorts",
+    "tema_clave": "dunning_kruger",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-34",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
