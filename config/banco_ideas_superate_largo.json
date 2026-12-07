@@ -622,6 +622,91 @@
       ],
       "enfoque": "El reto de un día sin queja, cerrar el día con tres cosas buenas, escribir un agradecimiento concreto y volver a lo que sí controlas. Cerrar con reinicio sin castigo si falla.",
       "tema_clave": "sin_quejarse"
+    },
+    {
+      "id": "sl-45",
+      "sub_nicho": "productividad",
+      "titulo": "4 métodos con nombre para organizar tu día",
+      "gancho": "Tu lista de pendientes no funciona porque no tiene método. Estos cuatro sí tienen nombre.",
+      "bundle": [
+        "su-61",
+        "su-62",
+        "su-64",
+        "su-63"
+      ],
+      "enfoque": "Explicar cada método con un ejemplo cotidiano y un reto de hoy. Cerrar invitando a elegir uno y probarlo mañana.",
+      "tema_clave": "metodos_organizacion"
+    },
+    {
+      "id": "sl-46",
+      "sub_nicho": "mente",
+      "titulo": "5 sesgos que te hacen decidir mal",
+      "gancho": "Tu mente decide con atajos, y algunos atajos te engañan. Estos cinco tienen nombre.",
+      "bundle": [
+        "su-66",
+        "su-68",
+        "su-69",
+        "su-70",
+        "su-74"
+      ],
+      "enfoque": "Explicar cada sesgo con un ejemplo y una pregunta para detectarlo. Sin tecnicismos.",
+      "tema_clave": "sesgos_nuevos"
+    },
+    {
+      "id": "sl-47",
+      "sub_nicho": "habitos",
+      "titulo": "Hábitos que no dependen de la voluntad",
+      "gancho": "La disciplina se acaba; el entorno y las señales siguen ahí. Así se arma un hábito que aguanta.",
+      "bundle": [
+        "su-75",
+        "su-76",
+        "su-77",
+        "su-78"
+      ],
+      "enfoque": "Explicar cada ajuste con un ejemplo y un reto pequeño para hoy. Cerrar con la idea de que el hábito mínimo se sostiene.",
+      "tema_clave": "habitos_sin_fuerza"
+    },
+    {
+      "id": "sl-48",
+      "sub_nicho": "accion",
+      "titulo": "4 retos simples para ordenar tu día",
+      "gancho": "No necesitas un plan perfecto: necesitas cuatro acciones pequeñas que puedas hacer hoy.",
+      "bundle": [
+        "su-79",
+        "su-80",
+        "su-31",
+        "su-43"
+      ],
+      "enfoque": "Presentar cada reto en un minuto y animar a hacer uno hoy. Cerrar con la idea de avanzar sin drama.",
+      "tema_clave": "retos_orden"
+    },
+    {
+      "id": "sl-49",
+      "sub_nicho": "mente",
+      "titulo": "Cuando tu mente te cuenta una historia falsa",
+      "gancho": "Tu cerebro prefiere una buena historia antes que los datos. Eso te puede hacer decidir mal.",
+      "bundle": [
+        "su-71",
+        "su-72",
+        "su-73",
+        "su-74"
+      ],
+      "enfoque": "Explicar cada trampa mental con un ejemplo y una forma de contrarrestarla. Sin tecnicismos.",
+      "tema_clave": "historias_mentales"
+    },
+    {
+      "id": "sl-50",
+      "sub_nicho": "productividad",
+      "titulo": "Divide, visualiza y empieza: 4 formas de destrabarte",
+      "gancho": "La tarea no es tan grande como parece; lo que está grande es la forma en que la miras.",
+      "bundle": [
+        "su-65",
+        "su-64",
+        "su-62",
+        "su-61"
+      ],
+      "enfoque": "Explicar cada técnica con un ejemplo y un primer paso concreto. Cerrar invitando a aplicar una hoy.",
+      "tema_clave": "destrabar"
     }
   ]
 }
