@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-17",
-    "titulo": "Deja lista esta noche tu acción de mañana #Shorts",
-    "tema_clave": "entorno",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-25",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-18",
     "idea_id": "su-30",
     "estado": "descartada"
@@ -1076,6 +1066,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-79",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "Método Ivy Lee: seis tareas y nada más #Shorts",
+    "tema_clave": "ivy_lee",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-61",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
