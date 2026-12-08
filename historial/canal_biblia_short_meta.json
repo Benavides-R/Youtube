@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-13",
-    "titulo": "Salmo 23: confianza cuando la muerte parece cerca #Shorts",
-    "tema_clave": "miedo",
-    "sub_nicho": "paz",
-    "formula": null,
-    "idea_id": "bi-02",
-    "pasaje": "Salmo 23:1-4",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-14",
     "titulo": "Confía plenamente: lección de Proverbios 3:5-6 #Shorts",
     "tema_clave": "confianza",
@@ -1137,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-61",
     "pasaje": "Isaías 43:18-19",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "¿Quieres tomar decisiones sabias? Proverbios 3:13 #Shorts",
+    "tema_clave": "sabiduria_tesoro",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-114",
+    "pasaje": "Proverbios 3:13",
     "fuente": "conocimiento_estable"
   }
 ]
