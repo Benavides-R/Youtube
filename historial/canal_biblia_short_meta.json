@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-14",
-    "titulo": "Confía plenamente: lección de Proverbios 3:5-6 #Shorts",
-    "tema_clave": "confianza",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-16",
-    "pasaje": "Proverbios 3:5-6",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-14",
     "titulo": "¿Cómo perdonar sin justificar el error? Efesios 4:32 #Shorts",
     "tema_clave": "perdon",
     "sub_nicho": "amor",
@@ -1137,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-114",
     "pasaje": "Proverbios 3:13",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "¿Con qué enfrentas un gigante? 1 Samuel 17:45 #Shorts",
+    "tema_clave": "gigantes",
+    "sub_nicho": "historias",
+    "formula": null,
+    "idea_id": "bi-70",
+    "pasaje": "1 Samuel 17:45",
     "fuente": "conocimiento_estable"
   }
 ]
