@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-17",
-    "titulo": "El obstáculo también puede ser el camino #Shorts",
-    "tema_clave": "obstaculo",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-15",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-17",
     "titulo": "Deja lista esta noche tu acción de mañana #Shorts",
     "tema_clave": "entorno",
     "sub_nicho": "habitos",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-71",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "Reto: di que no a una cosa hoy #Shorts",
+    "tema_clave": "decir_no_reto",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-79",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
