@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-18",
-    "idea_id": "su-30",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-18",
     "idea_id": "su-31",
     "estado": "descartada"
   },
@@ -1076,6 +1071,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-61",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titulo": "Pon la señal a la vista #Shorts",
+    "tema_clave": "senal_visible",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-75",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
