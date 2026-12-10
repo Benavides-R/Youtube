@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-15",
-    "titulo": "Mateo 6:19-21: cómo el corazón sigue al tesoro #Shorts",
-    "tema_clave": "tesoro",
-    "sub_nicho": "vida_practica",
-    "formula": null,
-    "idea_id": "bi-50",
-    "pasaje": "Mateo 6:19-21",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-16",
     "titulo": "¿Quieres renacer hoy? 2 Corintios 5:17 #Shorts",
     "tema_clave": "nueva_vida",
@@ -1137,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-117",
     "pasaje": "Proverbios 19:21",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Filipenses 4:6-7: transforma la ansiedad en oración #Shorts",
+    "tema_clave": "ansiedad",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-01",
+    "pasaje": "Filipenses 4:6-7",
     "fuente": "conocimiento_estable"
   }
 ]
