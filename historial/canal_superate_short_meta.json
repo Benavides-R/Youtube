@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-18",
-    "titulo": "Háblate como le hablas a un amigo #Shorts",
-    "tema_clave": "autocompasion",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-32",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-18",
     "idea_id": "su-03",
     "estado": "descartada"
   },
@@ -1086,6 +1076,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-66",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Descarga tu mente en una lista #Shorts",
+    "tema_clave": "gtd_lista",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-62",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
