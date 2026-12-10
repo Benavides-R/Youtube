@@ -618,5 +618,15 @@
     "fecha": "2026-12-10",
     "idea_id": "sl-47",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Cierra la noche con dos preguntas y mejora tu día",
+    "tema_clave": "habito_sueno",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "sl-25",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
