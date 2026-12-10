@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-18",
-    "idea_id": "su-31",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-18",
     "titulo": "Háblate como le hablas a un amigo #Shorts",
     "tema_clave": "autocompasion",
     "sub_nicho": "reto",
@@ -1081,6 +1076,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-75",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Tu mente pesa más lo malo #Shorts",
+    "tema_clave": "sesgo_negatividad",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-66",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
