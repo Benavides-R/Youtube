@@ -633,5 +633,15 @@
     "fecha": "2026-12-11",
     "idea_id": "sl-48",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Pregunta que rompe la duda y muestra tu impulso",
+    "tema_clave": "actuar_sin_plan",
+    "sub_nicho": "accion",
+    "formula": null,
+    "idea_id": "sl-28",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
