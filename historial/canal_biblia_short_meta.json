@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-10-16",
-    "titulo": "Génesis 50:20: transformar el daño en bien #Shorts",
-    "tema_clave": "jose",
-    "sub_nicho": "historias",
-    "formula": null,
-    "idea_id": "bi-68",
-    "pasaje": "Génesis 50:20",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-17",
-    "titulo": "¿Vives preocupado por el mañana? Mateo 6:25-34 #Shorts",
-    "tema_clave": "afan",
-    "sub_nicho": "paz",
-    "formula": null,
-    "idea_id": "bi-03",
-    "pasaje": "Mateo 6:25-34",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-17",
     "titulo": "Isaías 40:31: cómo volar como águila en la vida #Shorts",
     "tema_clave": "fuerzas",
@@ -1143,5 +1123,15 @@
     "fecha": "2026-12-11",
     "idea_id": "bi-119",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "¿Cómo sanar después del sufrimiento? 1 Pedro 5:10 #Shorts",
+    "tema_clave": "restauracion",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-120",
+    "pasaje": "1 Pedro 5:10",
+    "fuente": "conocimiento_estable"
   }
 ]
