@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-17",
-    "titulo": "Isaías 40:31: cómo volar como águila en la vida #Shorts",
-    "tema_clave": "fuerzas",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-17",
-    "pasaje": "Isaías 40:31",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-18",
     "titulo": "1 Juan 4:19: amar porque él nos amó primero #Shorts",
     "tema_clave": "amor",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-120",
     "pasaje": "1 Pedro 5:10",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "¿Cómo combinar estudio y oración? Proverbios 2:6 #Shorts",
+    "tema_clave": "sabiduria_dios",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-115",
+    "pasaje": "Proverbios 2:6",
     "fuente": "conocimiento_estable"
   }
 ]
