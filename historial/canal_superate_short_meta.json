@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-19",
-    "titulo": "Por qué te da más miedo perder que ganar #Shorts",
-    "tema_clave": "aversion_perdida",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-20",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-19",
     "idea_id": "su-16",
     "estado": "descartada"
   },
@@ -1086,6 +1076,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-73",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Una pregunta para romper la duda #Shorts",
+    "tema_clave": "pregunta_miedo",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-30",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
