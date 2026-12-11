@@ -1350,5 +1350,13 @@
     "sub_nicho": "conceptos",
     "idea_id": "cs-30",
     "pasaje": null
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "Si toma menos de dos minutos, hazlo ahora.",
+    "tema_clave": "dos_minutos",
+    "sub_nicho": "conceptos",
+    "idea_id": "cs-02",
+    "pasaje": null
   }
 ]
