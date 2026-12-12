@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-19",
-    "titulo": "No esperes ganas: empieza y llegan #Shorts",
-    "tema_clave": "ganas",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-17",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-20",
     "titulo": "Marca una X en el calendario cada día #Shorts",
     "tema_clave": "calendario",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-76",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-12",
+    "titulo": "Haz primero lo que más te cuesta #Shorts",
+    "tema_clave": "sapo",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-03",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
