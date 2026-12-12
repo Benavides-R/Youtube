@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-19",
-    "idea_id": "su-16",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-19",
     "titulo": "No esperes ganas: empieza y llegan #Shorts",
     "tema_clave": "ganas",
     "sub_nicho": "mentalidad",
@@ -1086,6 +1081,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-30",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-12",
+    "titulo": "Reemplaza el hábito, no solo lo quites #Shorts",
+    "tema_clave": "reemplazo_habito",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-76",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
