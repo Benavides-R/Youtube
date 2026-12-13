@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-20",
-    "titulo": "Marca una X en el calendario cada día #Shorts",
-    "tema_clave": "calendario",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-26",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-20",
     "titulo": "Un plan de 'si pasa esto, hago aquello' #Shorts",
     "tema_clave": "si_entonces",
     "sub_nicho": "tecnicas",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-03",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-13",
+    "titulo": "Cambia 'no puedo' por 'todavía no puedo' #Shorts",
+    "tema_clave": "mentalidad_crecimiento",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-16",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
