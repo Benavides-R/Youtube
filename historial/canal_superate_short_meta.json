@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-20",
-    "titulo": "Un plan de 'si pasa esto, hago aquello' #Shorts",
-    "tema_clave": "si_entonces",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-05",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-21",
     "titulo": "Hacer varias cosas a la vez te frena #Shorts",
     "tema_clave": "monotarea",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-16",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-13",
+    "titulo": "Una buena historia no siempre es cierta #Shorts",
+    "tema_clave": "falacia_narrativa",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-74",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
