@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-19",
-    "titulo": "¿Te comparas con otros? Salmo 139:14 #Shorts",
-    "tema_clave": "valor_propio",
-    "sub_nicho": "identidad",
-    "formula": null,
-    "idea_id": "bi-60",
-    "pasaje": "Salmo 139:14",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-20",
     "titulo": "¿Qué hacer bajo presión extrema? Daniel 3:16-18 #Shorts",
     "tema_clave": "fe_firme",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-118",
     "pasaje": "Salmo 118:24",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-13",
+    "titulo": "¿Cómo esperar en Dios sin sentir vacío? Salmo 62:1 #Shorts",
+    "tema_clave": "espera_silencio",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-105",
+    "pasaje": "Salmo 62:1",
     "fuente": "conocimiento_estable"
   }
 ]
