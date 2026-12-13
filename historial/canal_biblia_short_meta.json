@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-19",
-    "titulo": "¿Cómo actuar sin que te reconozcan? Colosenses 3:23 #Shorts",
-    "tema_clave": "trabajo",
-    "sub_nicho": "vida_practica",
-    "formula": null,
-    "idea_id": "bi-51",
-    "pasaje": "Colosenses 3:23",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-19",
     "titulo": "¿Te comparas con otros? Salmo 139:14 #Shorts",
     "tema_clave": "valor_propio",
     "sub_nicho": "identidad",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-109",
     "pasaje": "Isaías 40:29",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-13",
+    "titulo": "¿Cómo reaccionar cuando el día falla? Salmo 118:24 #Shorts",
+    "tema_clave": "alegria_hoy",
+    "sub_nicho": "vida_practica",
+    "formula": null,
+    "idea_id": "bi-118",
+    "pasaje": "Salmo 118:24",
     "fuente": "conocimiento_estable"
   }
 ]
