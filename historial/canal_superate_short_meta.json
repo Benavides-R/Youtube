@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-22",
-    "titulo": "Empieza solo un poco: el efecto Zeigarnik #Shorts",
-    "tema_clave": "zeigarnik",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-06",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-23",
     "titulo": "Dormir bien también es disciplina #Shorts",
     "tema_clave": "sueno",
@@ -1081,6 +1071,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-33",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Tres montones: haz, delega o elimina #Shorts",
+    "tema_clave": "tres_montones",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-63",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
