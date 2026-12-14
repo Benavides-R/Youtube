@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-20",
-    "idea_id": "bi-07",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-20",
     "titulo": "Salmo 34:18: cómo encontrar consuelo cuando duele #Shorts",
     "tema_clave": "dolor",
     "sub_nicho": "paz",
@@ -1132,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-112",
     "pasaje": "Romanos 5:8",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Proverbios 10:12: cómo el amor cubre las faltas #Shorts",
+    "tema_clave": "amor_cubre_faltas",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-116",
+    "pasaje": "Proverbios 10:12",
     "fuente": "conocimiento_estable"
   }
 ]
