@@ -1,35 +1,5 @@
 [
   {
-    "fecha": "2026-10-21",
-    "titulo": "Hacer varias cosas a la vez te frena #Shorts",
-    "tema_clave": "monotarea",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-33",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-21",
-    "titulo": "Por qué eliges lo fácil hoy y te arrepientes #Shorts",
-    "tema_clave": "sesgo_presente",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-21",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-22",
-    "titulo": "Cuando menos sabes, más te crees experto #Shorts",
-    "tema_clave": "dunning_kruger",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-34",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-22",
     "titulo": "Empieza solo un poco: el efecto Zeigarnik #Shorts",
     "tema_clave": "zeigarnik",
@@ -1103,5 +1073,15 @@
     "fecha": "2026-12-14",
     "idea_id": "su-80",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "El costo oculto de cambiar de tarea, elimínalo ahora #Shorts",
+    "tema_clave": "monotarea",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-33",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
