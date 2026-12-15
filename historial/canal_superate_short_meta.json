@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-10-23",
-    "titulo": "Dormir bien también es disciplina #Shorts",
-    "tema_clave": "sueno",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-27",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-23",
-    "titulo": "Siempre te toma más tiempo de lo que crees #Shorts",
-    "tema_clave": "planificacion",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-22",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-24",
     "titulo": "¿Esto te acerca o te aleja? #Shorts",
     "tema_clave": "filtro_acerca_aleja",
@@ -1088,5 +1068,15 @@
     "fecha": "2026-12-15",
     "idea_id": "su-77",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "Deja la ropa lista esta noche #Shorts",
+    "tema_clave": "ropa_noche",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-78",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
