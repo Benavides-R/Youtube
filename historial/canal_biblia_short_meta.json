@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-21",
-    "titulo": "¿Cómo ayudar a quien sufre a tu lado? Lucas 10:25-37 #Shorts",
-    "tema_clave": "projimo",
-    "sub_nicho": "amor",
-    "formula": null,
-    "idea_id": "bi-33",
-    "pasaje": "Lucas 10:25-37",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-22",
     "titulo": "¿Te falta claridad para una decisión? Santiago 1:5 #Shorts",
     "tema_clave": "sabiduria",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-122",
     "pasaje": "Salmo 31:24",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "¿Cómo confiar en Dios sin ver? Hebreos 11:6 #Shorts",
+    "tema_clave": "fe_agradar",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-110",
+    "pasaje": "Hebreos 11:6",
     "fuente": "conocimiento_estable"
   }
 ]
