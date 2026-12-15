@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-24",
-    "titulo": "¿Esto te acerca o te aleja? #Shorts",
-    "tema_clave": "filtro_acerca_aleja",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-43",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-24",
     "titulo": "Dale menos tiempo a esa tarea y verás #Shorts",
     "tema_clave": "parkinson",
     "sub_nicho": "tecnicas",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-78",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "Rompe la trampa del costo hundido y avanza #Shorts",
+    "tema_clave": "costo_hundido",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-18",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
