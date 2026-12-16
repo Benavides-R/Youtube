@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-25",
-    "titulo": "Por qué compararte te agota #Shorts",
-    "tema_clave": "comparacion",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-23",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-26",
     "titulo": "Los primeros minutos del día, sin celular #Shorts",
     "tema_clave": "celular_manana",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-64",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Convierte cada queja en un pedido y gana control #Shorts",
+    "tema_clave": "sin_quejarse",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-59",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
