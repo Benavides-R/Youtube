@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-22",
-    "titulo": "¿Quién te levanta cuando caes? Eclesiastés 4:9-10 #Shorts",
-    "tema_clave": "companerismo",
-    "sub_nicho": "vida_practica",
-    "formula": null,
-    "idea_id": "bi-52",
-    "pasaje": "Eclesiastés 4:9-10",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-23",
     "titulo": "¿Te sientes atrapado en recuerdos? Isaías 43:18-19 #Shorts",
     "tema_clave": "soltar_pasado",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-74",
     "pasaje": "Lucas 15:11-24",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "¿Te sientes ansioso sin razón? Juan 14:27 #Shorts",
+    "tema_clave": "paz",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-07",
+    "pasaje": "Juan 14:27",
     "fuente": "conocimiento_estable"
   }
 ]
