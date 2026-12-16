@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-25",
-    "titulo": "Deja de preguntarte \"¿por qué a mí?\" #Shorts",
-    "tema_clave": "reencuadre_pregunta",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-35",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-25",
     "titulo": "Por qué compararte te agota #Shorts",
     "tema_clave": "comparacion",
     "sub_nicho": "errores",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-67",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Un tablero para ver tu avance #Shorts",
+    "tema_clave": "kanban",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-64",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
