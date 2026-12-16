@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-22",
-    "titulo": "¿Te falta claridad para una decisión? Santiago 1:5 #Shorts",
-    "tema_clave": "sabiduria",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-43",
-    "pasaje": "Santiago 1:5",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-22",
     "titulo": "¿Quién te levanta cuando caes? Eclesiastés 4:9-10 #Shorts",
     "tema_clave": "companerismo",
     "sub_nicho": "vida_practica",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-110",
     "pasaje": "Hebreos 11:6",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Lucas 15:11-24: la gracia que no mereces #Shorts",
+    "tema_clave": "hijo_prodigo",
+    "sub_nicho": "historias",
+    "formula": null,
+    "idea_id": "bi-74",
+    "pasaje": "Lucas 15:11-24",
     "fuente": "conocimiento_estable"
   }
 ]
