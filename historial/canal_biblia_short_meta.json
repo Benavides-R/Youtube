@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-23",
-    "titulo": "¿Te sientes atrapado en recuerdos? Isaías 43:18-19 #Shorts",
-    "tema_clave": "soltar_pasado",
-    "sub_nicho": "identidad",
-    "formula": null,
-    "idea_id": "bi-61",
-    "pasaje": "Isaías 43:18-19",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-23",
     "titulo": "Isaías 41:10: cómo vencer el miedo con su presencia #Shorts",
     "tema_clave": "temor",
     "sub_nicho": "paz",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-07",
     "pasaje": "Juan 14:27",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "¿Cómo dar lo mejor sin que te vean? Colosenses 3:23 #Shorts",
+    "tema_clave": "trabajo",
+    "sub_nicho": "vida_practica",
+    "formula": null,
+    "idea_id": "bi-51",
+    "pasaje": "Colosenses 3:23",
     "fuente": "conocimiento_estable"
   }
 ]
