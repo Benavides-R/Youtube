@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-26",
-    "titulo": "Los primeros minutos del día, sin celular #Shorts",
-    "tema_clave": "celular_manana",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-28",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-26",
     "titulo": "Imagina que fracasaste antes de empezar #Shorts",
     "tema_clave": "premortem",
     "sub_nicho": "tecnicas",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-59",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Rompe el sesgo de anclaje y toma mejores decisiones #Shorts",
+    "tema_clave": "anclaje",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-51",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
