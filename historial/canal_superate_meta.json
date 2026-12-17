@@ -703,5 +703,15 @@
     "fecha": "2026-12-17",
     "idea_id": "sl-36",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Efecto halo: Cuando lo bonito encubre lo real",
+    "tema_clave": "sesgos_decision",
+    "sub_nicho": "mente",
+    "formula": null,
+    "idea_id": "sl-39",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
