@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-26",
-    "titulo": "Imagina que fracasaste antes de empezar #Shorts",
-    "tema_clave": "premortem",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-08",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-27",
     "titulo": "60 segundos de gratitud antes de dormir #Shorts",
     "tema_clave": "gratitud_dormir",
@@ -1076,6 +1066,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-51",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "¿Puedes iniciar el día sin chequear el móvil? #Shorts",
+    "tema_clave": "celular_manana",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-28",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
