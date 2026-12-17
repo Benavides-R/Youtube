@@ -753,5 +753,15 @@
     "fecha": "2026-12-17",
     "idea_id": "bl-21",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titulo": "Lo que dice 2 Corintios 5:7 sobre andar por fe",
+    "tema_clave": "nueva_criatura",
+    "sub_nicho": "cartas",
+    "formula": null,
+    "idea_id": "bl-38",
+    "pasaje": "2 Corintios 5:17; 2 Corintios 5:7; Efesios 2:10",
+    "fuente": "conocimiento_estable"
   }
 ]
