@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-27",
-    "titulo": "60 segundos de gratitud antes de dormir #Shorts",
-    "tema_clave": "gratitud_dormir",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-44",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-27",
     "idea_id": "su-37",
     "estado": "descartada"
   },
@@ -1076,6 +1066,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-28",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Divide la tarea hasta que dé risa #Shorts",
+    "tema_clave": "dividir_tarea",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-65",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
