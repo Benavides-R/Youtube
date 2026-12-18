@@ -728,5 +728,15 @@
     "fecha": "2026-12-18",
     "idea_id": "sl-30",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Convierte cada obstáculo en impulso de crecimiento",
+    "tema_clave": "valentia_diaria",
+    "sub_nicho": "accion",
+    "formula": null,
+    "idea_id": "sl-43",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
