@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-24",
-    "titulo": "2 Corintios 12:9: cómo confiar en la debilidad #Shorts",
-    "tema_clave": "debilidad",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-19",
-    "pasaje": "2 Corintios 12:9",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-25",
     "titulo": "¿Qué decir cuando el enojo sube? Proverbios 15:1 #Shorts",
     "tema_clave": "palabras",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-44",
     "pasaje": "Proverbios 4:23",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "2 Corintios 12:9: confiar en la gracia en debilidad #Shorts",
+    "tema_clave": "debilidad",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-19",
+    "pasaje": "2 Corintios 12:9",
     "fuente": "conocimiento_estable"
   }
 ]
