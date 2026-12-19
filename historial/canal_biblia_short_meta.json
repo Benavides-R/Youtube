@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-25",
-    "titulo": "¿Qué pensamientos deberías guardar? Proverbios 4:23 #Shorts",
-    "tema_clave": "corazon",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-44",
-    "pasaje": "Proverbios 4:23",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-26",
     "titulo": "Salmo 127:1: construye tu hogar con Dios #Shorts",
     "tema_clave": "hogar",
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-62",
     "pasaje": "Lamentaciones 3:22-23",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "¿Qué sentir cuando el dolor aprieta? Salmo 34:18 #Shorts",
+    "tema_clave": "dolor",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-08",
+    "pasaje": "Salmo 34:18",
     "fuente": "conocimiento_estable"
   }
 ]
