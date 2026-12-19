@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-28",
-    "titulo": "Empezar mal es parte del camino #Shorts",
-    "tema_clave": "empezar_mal",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-36",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-28",
     "titulo": "Cuenta hasta 5 y haz lo que evitas #Shorts",
     "tema_clave": "cinco_segundos",
     "sub_nicho": "tecnicas",
@@ -1081,6 +1071,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-60",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Juzgas el peligro por lo último que viste #Shorts",
+    "tema_clave": "sesgo_disponibilidad",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-37",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
