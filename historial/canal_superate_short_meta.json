@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-27",
-    "titulo": "Siempre dices \"mañana empiezo\" #Shorts",
-    "tema_clave": "yo_futuro",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-38",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-28",
     "titulo": "Empezar mal es parte del camino #Shorts",
     "tema_clave": "empezar_mal",
@@ -1081,6 +1071,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-68",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "¿Qué ocurre al agradecer sin pedir nada a cambio? #Shorts",
+    "tema_clave": "gracias_alguien",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-60",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
