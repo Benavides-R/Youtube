@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-26",
-    "titulo": "Salmo 127:1: construye tu hogar con Dios #Shorts",
-    "tema_clave": "hogar",
-    "sub_nicho": "vida_practica",
-    "formula": null,
-    "idea_id": "bi-53",
-    "pasaje": "Salmo 127:1",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-26",
     "idea_id": "bi-10",
     "estado": "descartada"
   },
@@ -1132,6 +1122,16 @@
     "formula": null,
     "idea_id": "bi-08",
     "pasaje": "Salmo 34:18",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Eclesiastés 4:9-10: cómo apoyarse mutuamente #Shorts",
+    "tema_clave": "companerismo",
+    "sub_nicho": "vida_practica",
+    "formula": null,
+    "idea_id": "bi-52",
+    "pasaje": "Eclesiastés 4:9-10",
     "fuente": "conocimiento_estable"
   }
 ]
