@@ -846,5 +846,15 @@
     "idea_id": "cv-05",
     "pasaje": null,
     "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Las fotos pueden llevar tu ubicación #Shorts",
+    "tema_clave": "exif_ubicacion",
+    "sub_nicho": "privacidad",
+    "formula": "Esto te cuesta (plata, batería o privacidad) sin que lo sepas",
+    "idea_id": "pr-08",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
