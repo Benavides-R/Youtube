@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-26",
-    "idea_id": "bi-10",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-26",
     "idea_id": "bi-11",
     "estado": "descartada"
   },
@@ -1132,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-52",
     "pasaje": "Eclesiastés 4:9-10",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "¿Cómo iluminar a tu familia cada día? Mateo 5:14-16 #Shorts",
+    "tema_clave": "sal_y_luz",
+    "sub_nicho": "historias",
+    "formula": null,
+    "idea_id": "bi-76",
+    "pasaje": "Mateo 5:14-16",
     "fuente": "conocimiento_estable"
   }
 ]
