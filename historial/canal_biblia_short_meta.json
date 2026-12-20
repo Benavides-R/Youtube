@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-26",
-    "idea_id": "bi-11",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-26",
     "titulo": "Isaías 26:3: cómo tener paz al fijar tu mente #Shorts",
     "tema_clave": "mente_en_paz",
     "sub_nicho": "paz",
@@ -1137,6 +1132,16 @@
     "formula": null,
     "idea_id": "bi-76",
     "pasaje": "Mateo 5:14-16",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "¿Cómo calmar una discusión? Proverbios 15:1 #Shorts",
+    "tema_clave": "palabras",
+    "sub_nicho": "amor",
+    "formula": null,
+    "idea_id": "bi-34",
+    "pasaje": "Proverbios 15:1",
     "fuente": "conocimiento_estable"
   }
 ]
