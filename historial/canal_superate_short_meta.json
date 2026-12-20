@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-28",
-    "titulo": "Cuenta hasta 5 y haz lo que evitas #Shorts",
-    "tema_clave": "cinco_segundos",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-09",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-29",
     "titulo": "No falles dos días seguidos #Shorts",
     "tema_clave": "nunca_dos_seguidos",
@@ -1081,6 +1071,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-37",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-20",
+    "titulo": "Regla de un día: evita dos fallos seguidos #Shorts",
+    "tema_clave": "nunca_dos_seguidos",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-40",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
