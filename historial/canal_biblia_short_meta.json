@@ -1,20 +1,5 @@
 [
   {
-    "fecha": "2026-10-27",
-    "titulo": "¿Sientes que todo llega tarde? Eclesiastés 3:1 #Shorts",
-    "tema_clave": "tiempo_de_dios",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-20",
-    "pasaje": "Eclesiastés 3:1",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-28",
-    "idea_id": "bi-72",
-    "estado": "descartada"
-  },
-  {
     "fecha": "2026-10-28",
     "titulo": "¿Sientes mucha presión en tu día? Juan 16:33 #Shorts",
     "tema_clave": "aflicciones",
@@ -1143,5 +1128,15 @@
     "fecha": "2026-12-21",
     "idea_id": "bi-20",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "¿Cómo seguir haciendo el bien sin ver? Gálatas 6:9 #Shorts",
+    "tema_clave": "perseverancia",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-23",
+    "pasaje": "Gálatas 6:9",
+    "fuente": "conocimiento_estable"
   }
 ]
