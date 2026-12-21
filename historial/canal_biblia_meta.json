@@ -803,5 +803,15 @@
     "fecha": "2026-12-21",
     "idea_id": "bl-41",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "¿Cómo enfrentar la tentación? Santiago 1:12",
+    "tema_clave": "fortaleza_no_temor",
+    "sub_nicho": "cartas",
+    "formula": null,
+    "idea_id": "bl-42",
+    "pasaje": "2 Timoteo 1:7; Santiago 1:12; Santiago 1:19; Romanos 15:13",
+    "fuente": "conocimiento_estable"
   }
 ]
