@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-10-26",
-    "titulo": "Isaías 26:3: cómo tener paz al fijar tu mente #Shorts",
-    "tema_clave": "mente_en_paz",
-    "sub_nicho": "paz",
-    "formula": null,
-    "idea_id": "bi-12",
-    "pasaje": "Isaías 26:3",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-27",
-    "titulo": "Lamentaciones 3:22-23: renueva tu esperanza hoy #Shorts",
-    "tema_clave": "nuevas_misericordias",
-    "sub_nicho": "identidad",
-    "formula": null,
-    "idea_id": "bi-62",
-    "pasaje": "Lamentaciones 3:22-23",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-27",
     "titulo": "¿Sientes que todo llega tarde? Eclesiastés 3:1 #Shorts",
     "tema_clave": "tiempo_de_dios",
@@ -1148,5 +1128,15 @@
     "fecha": "2026-12-21",
     "idea_id": "bi-45",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Proverbios 16:18: detecta la soberbia antes de caer #Shorts",
+    "tema_clave": "soberbia",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-46",
+    "pasaje": "Proverbios 16:18",
+    "fuente": "conocimiento_estable"
   }
 ]
