@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-29",
-    "idea_id": "su-45",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-29",
     "titulo": "Urgente no siempre es importante #Shorts",
     "tema_clave": "eisenhower",
     "sub_nicho": "tecnicas",
@@ -1086,6 +1081,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-69",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Solo ves a los que lo lograron #Shorts",
+    "tema_clave": "sesgo_superviviente",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-39",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
