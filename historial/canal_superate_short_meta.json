@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-10-29",
-    "idea_id": "su-39",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-29",
     "idea_id": "su-45",
     "estado": "descartada"
   },
@@ -1081,6 +1076,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-50",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Lo conocido se siente mejor #Shorts",
+    "tema_clave": "mera_exposicion",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-69",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
