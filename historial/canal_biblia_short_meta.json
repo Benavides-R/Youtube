@@ -1,35 +1,5 @@
 [
   {
-    "fecha": "2026-10-28",
-    "titulo": "Colosenses 3:13: perdona como Jesús cada día #Shorts",
-    "tema_clave": "perdon_mutuo",
-    "sub_nicho": "amor",
-    "formula": null,
-    "idea_id": "bi-35",
-    "pasaje": "Colosenses 3:13",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-29",
-    "titulo": "¿Por qué agradecer antes de pedir? Salmo 100:4 #Shorts",
-    "tema_clave": "accion_de_gracias",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-45",
-    "pasaje": "Salmo 100:4",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-29",
-    "titulo": "¿Qué hace Dios con el corazón herido? Salmo 147:3 #Shorts",
-    "tema_clave": "sanar",
-    "sub_nicho": "paz",
-    "formula": null,
-    "idea_id": "bi-13",
-    "pasaje": "Salmo 147:3",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-30",
     "titulo": "¿Quieres ahorrar sin estrés? Proverbios 21:5 #Shorts",
     "tema_clave": "planes",
@@ -1148,5 +1118,15 @@
     "fecha": "2026-12-22",
     "idea_id": "bi-10",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "¿Qué carga puedes soltar hoy? Salmo 55:22 #Shorts",
+    "tema_clave": "cargas",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-11",
+    "pasaje": "Salmo 55:22",
+    "fuente": "conocimiento_estable"
   }
 ]
