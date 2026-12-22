@@ -1138,5 +1138,15 @@
     "idea_id": "bi-64",
     "pasaje": "Salmo 30:5",
     "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-22",
+    "idea_id": "bi-09",
+    "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-22",
+    "idea_id": "bi-10",
+    "estado": "descartada"
   }
 ]
