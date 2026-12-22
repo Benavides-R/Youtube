@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-10-28",
-    "titulo": "¿Sientes mucha presión en tu día? Juan 16:33 #Shorts",
-    "tema_clave": "aflicciones",
-    "sub_nicho": "historias",
-    "formula": null,
-    "idea_id": "bi-73",
-    "pasaje": "Juan 16:33",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-10-28",
     "titulo": "Colosenses 3:13: perdona como Jesús cada día #Shorts",
     "tema_clave": "perdon_mutuo",
     "sub_nicho": "amor",
@@ -1137,6 +1127,16 @@
     "formula": null,
     "idea_id": "bi-23",
     "pasaje": "Gálatas 6:9",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "¿Cómo superar una noche de llanto? Salmo 30:5 #Shorts",
+    "tema_clave": "esperanza",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-64",
+    "pasaje": "Salmo 30:5",
     "fuente": "conocimiento_estable"
   }
 ]
