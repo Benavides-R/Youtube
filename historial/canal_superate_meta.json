@@ -763,5 +763,15 @@
     "fecha": "2026-12-22",
     "idea_id": "sl-25",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Marca tu progreso: X en el calendario y no abandones",
+    "tema_clave": "registro_habito",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "sl-42",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
