@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-29",
-    "titulo": "Urgente no siempre es importante #Shorts",
-    "tema_clave": "eisenhower",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-10",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-30",
     "titulo": "Regla 80/20: haz menos y con más foco #Shorts",
     "tema_clave": "pareto",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-39",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Cierra el día con dos preguntas #Shorts",
+    "tema_clave": "revision_dia",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-45",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
