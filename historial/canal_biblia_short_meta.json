@@ -1,20 +1,5 @@
 [
   {
-    "fecha": "2026-10-30",
-    "idea_id": "bi-22",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-10-30",
-    "titulo": "Gálatas 6:9: cómo no cansarse de hacer el bien #Shorts",
-    "tema_clave": "perseverancia",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-23",
-    "pasaje": "Gálatas 6:9",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-10-31",
     "idea_id": "bi-63",
     "estado": "descartada"
@@ -1133,5 +1118,15 @@
     "fecha": "2026-12-23",
     "idea_id": "bi-35",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "¿Cómo demostrar que eres discípulo? Juan 13:34-35 #Shorts",
+    "tema_clave": "amor_visible",
+    "sub_nicho": "amor",
+    "formula": null,
+    "idea_id": "bi-36",
+    "pasaje": "Juan 13:34-35",
+    "fuente": "conocimiento_estable"
   }
 ]
