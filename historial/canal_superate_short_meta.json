@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-10-31",
-    "titulo": "Pregunta \"por qué\" hasta llegar a la raíz #Shorts",
-    "tema_clave": "cinco_porques",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-46",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-01",
     "titulo": "Atate hoy a la decisión buena #Shorts",
     "tema_clave": "pacto_ulises",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-52",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Después de que pasa, crees que lo sabías #Shorts",
+    "tema_clave": "ilusion_retrospectiva",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-70",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
