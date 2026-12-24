@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-01",
-    "titulo": "Atate hoy a la decisión buena #Shorts",
-    "tema_clave": "pacto_ulises",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-47",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-05",
     "titulo": "¿Seguirías invirtiendo si empezaras ahora? #Shorts",
     "tema_clave": "costo_hundido",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-70",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Escribe tu plan 'si... entonces...' y actúa ya #Shorts",
+    "tema_clave": "si_entonces",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-05",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
