@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-01",
-    "titulo": "¿Hay esperanza tras el fracaso? Lucas 15:11-24 #Shorts",
-    "tema_clave": "hijo_prodigo",
-    "sub_nicho": "historias",
-    "formula": null,
-    "idea_id": "bi-74",
-    "pasaje": "Lucas 15:11-24",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-01",
     "titulo": "¿Quieres terminar el día sin ansiedad? Salmo 4:8 #Shorts",
     "tema_clave": "descanso",
     "sub_nicho": "paz",
@@ -1127,6 +1117,16 @@
     "formula": null,
     "idea_id": "bi-24",
     "pasaje": "Habacuc 2:3",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "Miqueas 6:8: tres pasos para agradar a Dios #Shorts",
+    "tema_clave": "justicia",
+    "sub_nicho": "caracter",
+    "formula": null,
+    "idea_id": "bi-47",
+    "pasaje": "Miqueas 6:8",
     "fuente": "conocimiento_estable"
   }
 ]
