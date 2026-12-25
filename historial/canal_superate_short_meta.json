@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-05",
-    "titulo": "¿Seguirías invirtiendo si empezaras ahora? #Shorts",
-    "tema_clave": "costo_hundido",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-18",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-05",
     "idea_id": "su-29",
     "estado": "descartada"
   },
@@ -1091,6 +1081,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-05",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "Desbloquea tu agenda diciendo no sin culpa #Shorts",
+    "tema_clave": "decir_no_reto",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-79",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
