@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-11-05",
-    "idea_id": "su-29",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-11-05",
     "titulo": "Habla a tu error como a un amigo y reduce la presión #Shorts",
     "tema_clave": "autocompasion",
     "sub_nicho": "reto",
@@ -1091,6 +1086,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-79",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "¿Dejas que la apariencia dicte tu juicio? #Shorts",
+    "tema_clave": "efecto_halo",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-53",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
