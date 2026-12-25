@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-01",
-    "titulo": "¿Quieres terminar el día sin ansiedad? Salmo 4:8 #Shorts",
-    "tema_clave": "descanso",
-    "sub_nicho": "paz",
-    "formula": null,
-    "idea_id": "bi-14",
-    "pasaje": "Salmo 4:8",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-02",
     "titulo": "Proverbios 16:18: cómo detectar el orgullo #Shorts",
     "tema_clave": "soberbia",
@@ -1127,6 +1117,16 @@
     "formula": null,
     "idea_id": "bi-47",
     "pasaje": "Miqueas 6:8",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "Isaías 26:3: cómo mantener paz al fijar tu mente #Shorts",
+    "tema_clave": "mente_en_paz",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-12",
+    "pasaje": "Isaías 26:3",
     "fuente": "conocimiento_estable"
   }
 ]
