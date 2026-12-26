@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-11-05",
-    "titulo": "Habla a tu error como a un amigo y reduce la presión #Shorts",
-    "tema_clave": "autocompasion",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-32",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-06",
-    "titulo": "¿Qué te preocupa? Elimina lo que no depende de ti #Shorts",
-    "tema_clave": "control",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-14",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-06",
     "titulo": "Hazlo tan pequeño que no puedas fallar #Shorts",
     "tema_clave": "habito_minimo",
@@ -1103,5 +1083,15 @@
     "fecha": "2026-12-26",
     "idea_id": "su-42",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-26",
+    "titulo": "Transforma una hoja en tu motor de hábitos #Shorts",
+    "tema_clave": "registro_habito",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-57",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
