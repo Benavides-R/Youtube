@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-06",
-    "titulo": "Hazlo tan pequeño que no puedas fallar #Shorts",
-    "tema_clave": "habito_minimo",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-56",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-07",
     "titulo": "Dale una hora fija a cada tarea #Shorts",
     "tema_clave": "bloque_tiempo",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-57",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-26",
+    "titulo": "¿Qué pasa cuando dejas algo sin terminar? #Shorts",
+    "tema_clave": "zeigarnik",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-06",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
