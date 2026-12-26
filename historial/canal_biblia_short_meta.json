@@ -1,25 +1,5 @@
 [
   {
-    "fecha": "2026-11-02",
-    "titulo": "Proverbios 16:18: cómo detectar el orgullo #Shorts",
-    "tema_clave": "soberbia",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-46",
-    "pasaje": "Proverbios 16:18",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-02",
-    "titulo": "¿Cómo avanzar mientras la visión tarda? Habacuc 2:3 #Shorts",
-    "tema_clave": "espera",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-24",
-    "pasaje": "Habacuc 2:3",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-03",
     "titulo": "Proverbios 17:17: ser amigo en la angustia #Shorts",
     "tema_clave": "amistad",
@@ -1133,5 +1113,15 @@
     "fecha": "2026-12-26",
     "idea_id": "bi-63",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-26",
+    "titulo": "¿Qué buenas obras Dios preparó para ti? Efesios 2:10 #Shorts",
+    "tema_clave": "hechura",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-65",
+    "pasaje": "Efesios 2:10",
+    "fuente": "conocimiento_estable"
   }
 ]
