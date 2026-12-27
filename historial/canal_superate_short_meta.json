@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-07",
-    "titulo": "La primera cifra te condiciona #Shorts",
-    "tema_clave": "anclaje",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-51",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-08",
     "titulo": "Haz una cosa incómoda al día #Shorts",
     "tema_clave": "valentia_diaria",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "mentalidad",
     "formula": null,
     "idea_id": "su-35",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-27",
+    "titulo": "Haz que tu meta lejana parezca cercana hoy #Shorts",
+    "tema_clave": "sesgo_presente",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-21",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
