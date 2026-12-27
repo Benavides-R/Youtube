@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-05",
-    "titulo": "¿Qué hacer que tu ejemplo inspire? Mateo 5:14-16 #Shorts",
-    "tema_clave": "sal_y_luz",
-    "sub_nicho": "historias",
-    "formula": null,
-    "idea_id": "bi-76",
-    "pasaje": "Mateo 5:14-16",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-05",
     "titulo": "¿Puedes creer y dudar a la vez? Marcos 9:23-24 #Shorts",
     "tema_clave": "duda",
     "sub_nicho": "fe",
@@ -1112,6 +1102,16 @@
     "formula": null,
     "idea_id": "bi-54",
     "pasaje": "Proverbios 21:5",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-27",
+    "titulo": "Marcos 9:23-24: cómo pedir ayuda con la incredulidad #Shorts",
+    "tema_clave": "duda",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-25",
+    "pasaje": "Marcos 9:23-24",
     "fuente": "conocimiento_estable"
   }
 ]
