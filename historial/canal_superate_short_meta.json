@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-08",
-    "titulo": "Distingue lo que sí depende de ti #Shorts",
-    "tema_clave": "locus_control",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-54",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-09",
     "titulo": "Lo que no registras se olvida #Shorts",
     "tema_clave": "registro_habito",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-29",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Plan a prueba: escribe por qué fallaría y soluciona #Shorts",
+    "tema_clave": "premortem",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-08",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
