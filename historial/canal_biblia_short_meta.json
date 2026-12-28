@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-06",
-    "titulo": "¿Cómo vivir con justicia y compasión? Miqueas 6:8 #Shorts",
-    "tema_clave": "justicia",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-47",
-    "pasaje": "Miqueas 6:8",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-06",
     "titulo": "¿Cuántas veces debes perdonar? Mateo 18:21-22 #Shorts",
     "tema_clave": "perdon_sin_limite",
     "sub_nicho": "amor",
@@ -1112,6 +1102,16 @@
     "formula": null,
     "idea_id": "bi-100",
     "pasaje": "Josué 1:1-5",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "¿Cómo vender las heridas del alma? Salmo 147:3 #Shorts",
+    "tema_clave": "sanar",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-13",
+    "pasaje": "Salmo 147:3",
     "fuente": "conocimiento_estable"
   }
 ]
