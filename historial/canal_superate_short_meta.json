@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-08",
-    "titulo": "Haz una cosa incómoda al día #Shorts",
-    "tema_clave": "valentia_diaria",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-58",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-08",
     "titulo": "Distingue lo que sí depende de ti #Shorts",
     "tema_clave": "locus_control",
     "sub_nicho": "mentalidad",
@@ -1091,6 +1081,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-21",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Una sola prioridad para hoy #Shorts",
+    "tema_clave": "una_prioridad",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-29",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
