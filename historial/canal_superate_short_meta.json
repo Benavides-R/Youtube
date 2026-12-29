@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-09",
-    "titulo": "Lo que no registras se olvida #Shorts",
-    "tema_clave": "registro_habito",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-57",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-09",
     "idea_id": "su-49",
     "estado": "descartada"
   },
@@ -1091,6 +1081,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-08",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Haz que la primera acción sea inevitable mañana #Shorts",
+    "tema_clave": "entorno",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-25",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
