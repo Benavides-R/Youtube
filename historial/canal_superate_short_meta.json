@@ -1,11 +1,6 @@
 [
   {
     "fecha": "2026-11-09",
-    "idea_id": "su-49",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-11-09",
     "titulo": "Todo tarda más de lo que crees #Shorts",
     "tema_clave": "hofstadter",
     "sub_nicho": "tecnicas",
@@ -1091,6 +1086,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-25",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-29",
+    "titulo": "Reto: supera tu versión de ayer en 5 minutos #Shorts",
+    "tema_clave": "comparacion",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-23",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
