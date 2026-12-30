@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-09",
-    "titulo": "¿Eres envidioso? 1 Corintios 13:4-7 #Shorts",
-    "tema_clave": "amor_definicion",
-    "sub_nicho": "amor",
-    "formula": null,
-    "idea_id": "bi-39",
-    "pasaje": "1 Corintios 13:4-7",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-09",
     "titulo": "¿Qué ilumina tu camino hoy? Salmo 119:105 #Shorts",
     "tema_clave": "palabra_lampara",
     "sub_nicho": "caracter",
@@ -1102,6 +1092,16 @@
     "formula": null,
     "idea_id": "bi-96",
     "pasaje": "Hebreos 6:19",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "¿Cómo el dolor puede traer bien? Romanos 8:28 #Shorts",
+    "tema_clave": "proposito",
+    "sub_nicho": "fe",
+    "formula": null,
+    "idea_id": "bi-26",
+    "pasaje": "Romanos 8:28",
     "fuente": "conocimiento_estable"
   }
 ]
