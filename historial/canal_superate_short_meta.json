@@ -1,35 +1,5 @@
 [
   {
-    "fecha": "2026-11-10",
-    "titulo": "Preferimos lo de siempre aunque no funcione #Shorts",
-    "tema_clave": "sesgo_status_quo",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-52",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-10",
-    "titulo": "Sentir que no mereces estar ahí #Shorts",
-    "tema_clave": "impostor",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-55",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-11",
-    "titulo": "24 horas sin quejarte #Shorts",
-    "tema_clave": "sin_quejarse",
-    "sub_nicho": "reto",
-    "formula": null,
-    "idea_id": "su-59",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-11",
     "idea_id": "su-01",
     "estado": "descartada"
@@ -1108,5 +1078,15 @@
     "fecha": "2026-12-30",
     "idea_id": "su-09",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Transforma tareas en resultados usando Eisenhower #Shorts",
+    "tema_clave": "eisenhower",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-10",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
