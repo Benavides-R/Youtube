@@ -848,5 +848,15 @@
     "fecha": "2026-12-30",
     "idea_id": "sl-42",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Elimina la tentación con un simple ajuste",
+    "tema_clave": "dejar_habitos_malos",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "sl-22",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
