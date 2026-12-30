@@ -1,35 +1,5 @@
 [
   {
-    "fecha": "2026-11-07",
-    "titulo": "Salmo 90:12: sabiduría para el tiempo que tienes #Shorts",
-    "tema_clave": "contar_dias",
-    "sub_nicho": "identidad",
-    "formula": null,
-    "idea_id": "bi-66",
-    "pasaje": "Salmo 90:12",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-08",
-    "titulo": "Lo que dice Romanos 8:28 sobre el sufrimiento #Shorts",
-    "tema_clave": "proposito",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-26",
-    "pasaje": "Romanos 8:28",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-08",
-    "titulo": "¿Qué confiar cuando un líder se va? Josué 1:1-5 #Shorts",
-    "tema_clave": "joshua_transicion",
-    "sub_nicho": "historias",
-    "formula": null,
-    "idea_id": "bi-100",
-    "pasaje": "Josué 1:1-5",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-09",
     "titulo": "¿Eres envidioso? 1 Corintios 13:4-7 #Shorts",
     "tema_clave": "amor_definicion",
@@ -1123,5 +1093,15 @@
     "fecha": "2026-12-30",
     "idea_id": "bi-95",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "¿Qué ancla usar cuando la vida tiembla? Hebreos 6:19 #Shorts",
+    "tema_clave": "ancla_alma",
+    "sub_nicho": "identidad",
+    "formula": null,
+    "idea_id": "bi-96",
+    "pasaje": "Hebreos 6:19",
+    "fuente": "conocimiento_estable"
   }
 ]
