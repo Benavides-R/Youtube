@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-09",
-    "titulo": "¿Qué ilumina tu camino hoy? Salmo 119:105 #Shorts",
-    "tema_clave": "palabra_lampara",
-    "sub_nicho": "caracter",
-    "formula": null,
-    "idea_id": "bi-48",
-    "pasaje": "Salmo 119:105",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-10",
     "titulo": "Proverbios 22:6: cómo guiar a tus hijos #Shorts",
     "tema_clave": "ensenar_ninos",
@@ -1102,6 +1092,16 @@
     "formula": null,
     "idea_id": "bi-26",
     "pasaje": "Romanos 8:28",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "¿Cómo ser hermano en la angustia? Proverbios 17:17 #Shorts",
+    "tema_clave": "amistad",
+    "sub_nicho": "vida_practica",
+    "formula": null,
+    "idea_id": "bi-55",
+    "pasaje": "Proverbios 17:17",
     "fuente": "conocimiento_estable"
   }
 ]
