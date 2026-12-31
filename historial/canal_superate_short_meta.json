@@ -1,20 +1,5 @@
 [
   {
-    "fecha": "2026-11-11",
-    "idea_id": "su-01",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-11-11",
-    "titulo": "Actúa al instante: la regla de los 2 minutos #Shorts",
-    "tema_clave": "dos_minutos",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-02",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-12",
     "titulo": "Transforma tu rutina: de la taza al plan del día #Shorts",
     "tema_clave": "habito_anclado",
@@ -1093,5 +1078,15 @@
     "fecha": "2026-12-31",
     "idea_id": "su-30",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "¿Puedes mantenerte en una sola cosa 20 minutos? #Shorts",
+    "tema_clave": "monotarea",
+    "sub_nicho": "reto",
+    "formula": null,
+    "idea_id": "su-33",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
