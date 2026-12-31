@@ -1088,5 +1088,10 @@
     "idea_id": "su-10",
     "pasaje": null,
     "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-31",
+    "idea_id": "su-30",
+    "estado": "descartada"
   }
 ]
