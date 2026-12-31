@@ -1,21 +1,6 @@
 [
   {
     "fecha": "2026-11-10",
-    "titulo": "Proverbios 22:6: cómo guiar a tus hijos #Shorts",
-    "tema_clave": "ensenar_ninos",
-    "sub_nicho": "vida_practica",
-    "formula": null,
-    "idea_id": "bi-58",
-    "pasaje": "Proverbios 22:6",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-10",
-    "idea_id": "bi-94",
-    "estado": "descartada"
-  },
-  {
-    "fecha": "2026-11-10",
     "titulo": "¿Te falta esperanza verdadera? Romanos 15:13 #Shorts",
     "tema_clave": "dios_esperanza",
     "sub_nicho": "identidad",
@@ -1108,5 +1093,15 @@
     "fecha": "2026-12-31",
     "idea_id": "bi-14",
     "estado": "descartada"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Salmo 91:1-2: vivir bajo la sombra del Altísimo #Shorts",
+    "tema_clave": "refugio",
+    "sub_nicho": "paz",
+    "formula": null,
+    "idea_id": "bi-15",
+    "pasaje": "Salmo 91:1-2",
+    "fuente": "conocimiento_estable"
   }
 ]
