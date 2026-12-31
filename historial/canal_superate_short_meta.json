@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-12",
-    "titulo": "Transforma tu rutina: de la taza al plan del día #Shorts",
-    "tema_clave": "habito_anclado",
-    "sub_nicho": "habitos",
-    "formula": null,
-    "idea_id": "su-24",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-12",
     "titulo": "Una virtud no lo cubre todo #Shorts",
     "tema_clave": "efecto_halo",
     "sub_nicho": "errores",
@@ -1086,6 +1076,16 @@
     "sub_nicho": "reto",
     "formula": null,
     "idea_id": "su-33",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Deja de esperar al futuro y produce resultados hoy #Shorts",
+    "tema_clave": "yo_futuro",
+    "sub_nicho": "errores",
+    "formula": null,
+    "idea_id": "su-38",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
