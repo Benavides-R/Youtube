@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-12",
-    "titulo": "Una virtud no lo cubre todo #Shorts",
-    "tema_clave": "efecto_halo",
-    "sub_nicho": "errores",
-    "formula": null,
-    "idea_id": "su-53",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-13",
     "titulo": "Haz del tropiezo el mapa hacia tu meta #Shorts",
     "tema_clave": "obstaculo",
@@ -1086,6 +1076,16 @@
     "sub_nicho": "errores",
     "formula": null,
     "idea_id": "su-38",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Reto hoy: elige un hábito y márcalo en tu calendario #Shorts",
+    "tema_clave": "calendario",
+    "sub_nicho": "habitos",
+    "formula": null,
+    "idea_id": "su-26",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
