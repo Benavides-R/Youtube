@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-10",
-    "titulo": "¿Te falta esperanza verdadera? Romanos 15:13 #Shorts",
-    "tema_clave": "dios_esperanza",
-    "sub_nicho": "identidad",
-    "formula": null,
-    "idea_id": "bi-95",
-    "pasaje": "Romanos 15:13",
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-11",
     "titulo": "¿Por qué la luz de Dios vence al miedo? Salmo 27:1 #Shorts",
     "tema_clave": "luz_salvacion",
@@ -1102,6 +1092,16 @@
     "formula": null,
     "idea_id": "bi-15",
     "pasaje": "Salmo 91:1-2",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Josué 1:6-9: fuerza y confianza al liderar #Shorts",
+    "tema_clave": "joshua_valiente",
+    "sub_nicho": "historias",
+    "formula": null,
+    "idea_id": "bi-101",
+    "pasaje": "Josué 1:6-9",
     "fuente": "conocimiento_estable"
   }
 ]
