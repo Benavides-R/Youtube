@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-11",
-    "titulo": "¿Por qué la luz de Dios vence al miedo? Salmo 27:1 #Shorts",
-    "tema_clave": "luz_salvacion",
-    "sub_nicho": "fe",
-    "formula": null,
-    "idea_id": "bi-27",
-    "pasaje": "Salmo 27:1",
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-11",
     "titulo": "¿Te sientes sin fuerzas? Josué 1:6-9 #Shorts",
     "tema_clave": "joshua_valiente",
     "sub_nicho": "historias",
@@ -1102,6 +1092,16 @@
     "formula": null,
     "idea_id": "bi-101",
     "pasaje": "Josué 1:6-9",
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "¿Qué queda cuando todo pasa? 1 Corintios 13:8 #Shorts",
+    "tema_clave": "amor_no_acaba",
+    "sub_nicho": "amor",
+    "formula": null,
+    "idea_id": "bi-78",
+    "pasaje": "1 Corintios 13:8",
     "fuente": "conocimiento_estable"
   }
 ]
