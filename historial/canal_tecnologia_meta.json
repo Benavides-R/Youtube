@@ -976,5 +976,15 @@
     "idea_id": "es-11",
     "pasaje": null,
     "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Silencia una app sin silenciar todo #Shorts",
+    "tema_clave": "silenciar_app",
+    "sub_nicho": "funciones",
+    "formula": "La función que tu Android ya trae y no usas",
+    "idea_id": "fn-13",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
   }
 ]
