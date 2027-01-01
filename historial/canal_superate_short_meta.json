@@ -1,16 +1,6 @@
 [
   {
     "fecha": "2026-11-13",
-    "titulo": "Haz del tropiezo el mapa hacia tu meta #Shorts",
-    "tema_clave": "obstaculo",
-    "sub_nicho": "mentalidad",
-    "formula": null,
-    "idea_id": "su-15",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
-    "fecha": "2026-11-13",
     "titulo": "Un detalle extra, un gran impulso #Shorts",
     "tema_clave": "mejoras_pequenas",
     "sub_nicho": "tecnicas",
@@ -1086,6 +1076,16 @@
     "sub_nicho": "habitos",
     "formula": null,
     "idea_id": "su-26",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "Trabaja en bloques de 25 minutos #Shorts",
+    "tema_clave": "pomodoro",
+    "sub_nicho": "tecnicas",
+    "formula": null,
+    "idea_id": "su-01",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
