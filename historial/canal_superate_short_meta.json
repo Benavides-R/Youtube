@@ -1,15 +1,5 @@
 [
   {
-    "fecha": "2026-11-13",
-    "titulo": "Un detalle extra, un gran impulso #Shorts",
-    "tema_clave": "mejoras_pequenas",
-    "sub_nicho": "tecnicas",
-    "formula": null,
-    "idea_id": "su-04",
-    "pasaje": null,
-    "fuente": "conocimiento_estable"
-  },
-  {
     "fecha": "2026-11-14",
     "titulo": "Escribe un gracias que no esperabas #Shorts",
     "tema_clave": "gracias_alguien",
@@ -1086,6 +1076,16 @@
     "sub_nicho": "tecnicas",
     "formula": null,
     "idea_id": "su-01",
+    "pasaje": null,
+    "fuente": "conocimiento_estable"
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Reto Epicteto: escribe, tacha y transforma #Shorts",
+    "tema_clave": "control",
+    "sub_nicho": "mentalidad",
+    "formula": null,
+    "idea_id": "su-14",
     "pasaje": null,
     "fuente": "conocimiento_estable"
   }
